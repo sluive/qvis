@@ -67,7 +67,6 @@ Some features are blocked until real program output exists:
 - ORCA `orca_plot` density cubes
 - ORCA EDA-NOCV and DLPNO-LED outputs
 
-If you can share such files under a licence that allows redistribution, please get in touch.
 
 ### Next
 
