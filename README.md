@@ -8,7 +8,7 @@
 
 Q-Vis is a desktop application in development. It reads quantum-chemistry output for a sequence of structures along a reaction path (NEB, IRC, or hand-picked intermediates and transition states), maps atoms consistently across that sequence, and shows how charge and electron density move during the reaction.
 
-It is written for organometallic chemistry: Pt/Pd/Rh complexes, C–H activation, ligand exchange, dissociation, ferrocenophanes and mixed-valence charge transfer. The main input is ORCA, with ADF/AMS as a secondary source.
+It is written for organometallic chemistry: Pt/Pd/Rh complexes, C–H activation, ligand exchange, dissociation, supramolecular Chemistry, Coordination Complexes... and mixed-valence charge transfer! The main input is ORCA, with ADF/AMS as a secondary source.
 
 > This repository only describes the project and reports progress. The source code is developed in a private repository. See [Access](#access).
 
